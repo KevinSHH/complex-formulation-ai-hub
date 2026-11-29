@@ -1,42 +1,42 @@
 {
   "meta": {
-    "total_papers": 5122,
-    "total_ml_papers": 1474,
+    "total_papers": 5158,
+    "total_ml_papers": 1482,
     "domains": {
       "in_situ_gel": {
         "label": "In Situ Gel",
         "label_cn": "原位凝胶",
         "icon": "💧",
-        "total": 387,
+        "total": 389,
         "ml": 57
       },
       "liposome": {
         "label": "Liposome",
         "label_cn": "脂质体",
         "icon": "🧫",
-        "total": 1953,
-        "ml": 618
+        "total": 1962,
+        "ml": 622
       },
       "microsphere": {
         "label": "Microsphere",
         "label_cn": "微球",
         "icon": "⚪",
-        "total": 884,
-        "ml": 268
+        "total": 892,
+        "ml": 271
       },
       "nanocrystal": {
         "label": "Nanocrystal",
         "label_cn": "纳米晶",
         "icon": "💎",
-        "total": 1130,
+        "total": 1139,
         "ml": 375
       },
       "plga_design": {
         "label": "PLGA Design",
         "label_cn": "PLGA 设计",
         "icon": "🧬",
-        "total": 768,
-        "ml": 156
+        "total": 776,
+        "ml": 157
       }
     }
   },
@@ -45,13 +45,13 @@
     "Deep Learning": 131,
     "Molecular Dynamics": 115,
     "Transformer / LLM": 107,
-    "XGBoost": 85,
+    "XGBoost": 87,
     "ANN / MLP": 81,
-    "Ensemble": 70,
+    "Ensemble": 71,
     "Random Forest": 68,
-    "Gaussian Process": 55,
+    "Gaussian Process": 56,
     "Linear / PLS": 39,
-    "SVM": 37,
+    "SVM": 38,
     "CNN": 35,
     "GNN": 27,
     "Genetic Algorithm": 20,
@@ -62,33 +62,33 @@
     "AutoML": 4
   },
   "formulation_types": {
-    "Nanoparticle (generic)": 1679,
-    "Lipid nanoparticle (LNP)": 793,
-    "mRNA / nucleic acid carrier": 571,
-    "Hydrogel": 375,
+    "Nanoparticle (generic)": 1687,
+    "Lipid nanoparticle (LNP)": 795,
+    "mRNA / nucleic acid carrier": 572,
+    "Hydrogel": 377,
     "Liposome": 357,
-    "Microsphere": 292,
-    "Nanocrystal": 188,
-    "PLGA nanoparticle": 127,
+    "Microsphere": 295,
+    "Nanocrystal": 189,
+    "PLGA nanoparticle": 129,
     "Nanosuspension": 117,
     "Thermosensitive hydrogel": 113,
     "In situ gel": 82,
-    "PLGA microsphere": 67,
+    "PLGA microsphere": 68,
     "Block copolymer": 51,
-    "PLGA implant": 30
+    "PLGA implant": 31
   },
   "input_features": {
-    "Concentration": 488,
-    "Particle size": 390,
+    "Concentration": 491,
+    "Particle size": 392,
     "Temperature": 340,
-    "Zeta potential": 303,
+    "Zeta potential": 304,
     "Process parameters": 293,
     "Drug loading": 283,
-    "pH": 193,
-    "Viscosity": 142,
+    "pH": 194,
+    "Viscosity": 143,
     "Surfactant concentration": 100,
     "Polymer molecular weight": 58,
-    "Polymer/lipid ratio": 56,
+    "Polymer/lipid ratio": 58,
     "Molecular descriptors": 54,
     "temperature": 13,
     "particle size": 5,
@@ -414,7 +414,7 @@
     "2023": 50,
     "2024": 55,
     "2025": 106,
-    "2026": 4621,
+    "2026": 4657,
     "2027": 7
   },
   "domain_model_matrix": {
@@ -441,7 +441,7 @@
       "VAE / GAN": 74,
       "Transformer / LLM": 48,
       "Molecular Dynamics": 45,
-      "XGBoost": 40,
+      "XGBoost": 41,
       "Random Forest": 23,
       "ANN / MLP": 23,
       "Ensemble": 23,
@@ -464,10 +464,10 @@
       "ANN / MLP": 15,
       "XGBoost": 15,
       "Transformer / LLM": 11,
+      "Ensemble": 10,
       "CNN": 10,
-      "Ensemble": 9,
-      "SVM": 9,
-      "Gaussian Process": 7,
+      "SVM": 10,
+      "Gaussian Process": 8,
       "Linear / PLS": 7,
       "Molecular Dynamics": 7,
       "RNN / LSTM": 4,
@@ -500,7 +500,7 @@
       "VAE / GAN": 34,
       "Molecular Dynamics": 18,
       "Transformer / LLM": 13,
-      "XGBoost": 12,
+      "XGBoost": 13,
       "Gaussian Process": 9,
       "ANN / MLP": 8,
       "Linear / PLS": 7,
