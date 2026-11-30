@@ -1,76 +1,76 @@
 {
   "meta": {
-    "total_papers": 5158,
-    "total_ml_papers": 1482,
+    "total_papers": 5188,
+    "total_ml_papers": 1493,
     "domains": {
       "in_situ_gel": {
         "label": "In Situ Gel",
         "label_cn": "原位凝胶",
         "icon": "💧",
-        "total": 389,
+        "total": 392,
         "ml": 57
       },
       "liposome": {
         "label": "Liposome",
         "label_cn": "脂质体",
         "icon": "🧫",
-        "total": 1962,
-        "ml": 622
+        "total": 1977,
+        "ml": 628
       },
       "microsphere": {
         "label": "Microsphere",
         "label_cn": "微球",
         "icon": "⚪",
-        "total": 892,
-        "ml": 271
+        "total": 896,
+        "ml": 274
       },
       "nanocrystal": {
         "label": "Nanocrystal",
         "label_cn": "纳米晶",
         "icon": "💎",
-        "total": 1139,
-        "ml": 375
+        "total": 1144,
+        "ml": 376
       },
       "plga_design": {
         "label": "PLGA Design",
         "label_cn": "PLGA 设计",
         "icon": "🧬",
-        "total": 776,
-        "ml": 157
+        "total": 779,
+        "ml": 158
       }
     }
   },
   "ai_models": {
     "VAE / GAN": 145,
-    "Deep Learning": 131,
+    "Deep Learning": 132,
     "Molecular Dynamics": 115,
-    "Transformer / LLM": 107,
-    "XGBoost": 87,
+    "Transformer / LLM": 108,
+    "XGBoost": 88,
     "ANN / MLP": 81,
     "Ensemble": 71,
     "Random Forest": 68,
     "Gaussian Process": 56,
     "Linear / PLS": 39,
     "SVM": 38,
-    "CNN": 35,
+    "CNN": 36,
     "GNN": 27,
     "Genetic Algorithm": 20,
     "RNN / LSTM": 15,
+    "k-NN": 14,
     "Decision Tree": 14,
     "Reinforcement Learning": 13,
-    "k-NN": 13,
     "AutoML": 4
   },
   "formulation_types": {
-    "Nanoparticle (generic)": 1687,
-    "Lipid nanoparticle (LNP)": 795,
-    "mRNA / nucleic acid carrier": 572,
-    "Hydrogel": 377,
-    "Liposome": 357,
-    "Microsphere": 295,
+    "Nanoparticle (generic)": 1702,
+    "Lipid nanoparticle (LNP)": 806,
+    "mRNA / nucleic acid carrier": 581,
+    "Hydrogel": 380,
+    "Liposome": 361,
+    "Microsphere": 296,
     "Nanocrystal": 189,
-    "PLGA nanoparticle": 129,
-    "Nanosuspension": 117,
+    "PLGA nanoparticle": 130,
+    "Nanosuspension": 120,
     "Thermosensitive hydrogel": 113,
     "In situ gel": 82,
     "PLGA microsphere": 68,
@@ -78,15 +78,15 @@
     "PLGA implant": 31
   },
   "input_features": {
-    "Concentration": 491,
-    "Particle size": 392,
-    "Temperature": 340,
-    "Zeta potential": 304,
-    "Process parameters": 293,
-    "Drug loading": 283,
+    "Concentration": 494,
+    "Particle size": 397,
+    "Temperature": 341,
+    "Zeta potential": 306,
+    "Process parameters": 298,
+    "Drug loading": 287,
     "pH": 194,
-    "Viscosity": 143,
-    "Surfactant concentration": 100,
+    "Viscosity": 145,
+    "Surfactant concentration": 101,
     "Polymer molecular weight": 58,
     "Polymer/lipid ratio": 58,
     "Molecular descriptors": 54,
@@ -414,8 +414,8 @@
     "2023": 50,
     "2024": 55,
     "2025": 106,
-    "2026": 4657,
-    "2027": 7
+    "2026": 4686,
+    "2027": 8
   },
   "domain_model_matrix": {
     "in_situ_gel": {
@@ -439,9 +439,9 @@
     "liposome": {
       "Deep Learning": 76,
       "VAE / GAN": 74,
-      "Transformer / LLM": 48,
+      "Transformer / LLM": 49,
       "Molecular Dynamics": 45,
-      "XGBoost": 41,
+      "XGBoost": 42,
       "Random Forest": 23,
       "ANN / MLP": 23,
       "Ensemble": 23,
@@ -450,7 +450,7 @@
       "Linear / PLS": 16,
       "CNN": 13,
       "SVM": 12,
-      "k-NN": 7,
+      "k-NN": 8,
       "RNN / LSTM": 7,
       "Reinforcement Learning": 6,
       "Decision Tree": 5,
@@ -458,7 +458,7 @@
       "AutoML": 1
     },
     "microsphere": {
-      "Deep Learning": 25,
+      "Deep Learning": 26,
       "Random Forest": 22,
       "VAE / GAN": 16,
       "ANN / MLP": 15,
@@ -486,8 +486,8 @@
       "Gaussian Process": 16,
       "Random Forest": 16,
       "VAE / GAN": 13,
+      "CNN": 12,
       "SVM": 11,
-      "CNN": 11,
       "Linear / PLS": 7,
       "Genetic Algorithm": 7,
       "GNN": 6,
