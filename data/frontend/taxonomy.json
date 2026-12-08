@@ -1,42 +1,42 @@
 {
   "meta": {
-    "total_papers": 5439,
-    "total_ml_papers": 1571,
+    "total_papers": 5459,
+    "total_ml_papers": 1580,
     "domains": {
       "in_situ_gel": {
         "label": "In Situ Gel",
         "label_cn": "原位凝胶",
         "icon": "💧",
-        "total": 427,
+        "total": 428,
         "ml": 60
       },
       "liposome": {
         "label": "Liposome",
         "label_cn": "脂质体",
         "icon": "🧫",
-        "total": 2054,
-        "ml": 657
+        "total": 2060,
+        "ml": 659
       },
       "microsphere": {
         "label": "Microsphere",
         "label_cn": "微球",
         "icon": "⚪",
-        "total": 941,
-        "ml": 290
+        "total": 946,
+        "ml": 293
       },
       "nanocrystal": {
         "label": "Nanocrystal",
         "label_cn": "纳米晶",
         "icon": "💎",
-        "total": 1197,
-        "ml": 398
+        "total": 1203,
+        "ml": 401
       },
       "plga_design": {
         "label": "PLGA Design",
         "label_cn": "PLGA 设计",
         "icon": "🧬",
-        "total": 820,
-        "ml": 166
+        "total": 822,
+        "ml": 167
       }
     }
   },
@@ -45,29 +45,29 @@
     "Deep Learning": 138,
     "Molecular Dynamics": 117,
     "Transformer / LLM": 114,
-    "XGBoost": 90,
+    "XGBoost": 91,
     "ANN / MLP": 90,
-    "Ensemble": 75,
-    "Random Forest": 71,
+    "Ensemble": 77,
+    "Random Forest": 72,
     "Gaussian Process": 57,
-    "SVM": 42,
-    "Linear / PLS": 42,
+    "SVM": 43,
+    "Linear / PLS": 43,
     "CNN": 39,
     "GNN": 29,
     "Genetic Algorithm": 22,
+    "Decision Tree": 17,
     "RNN / LSTM": 16,
-    "Decision Tree": 16,
     "k-NN": 15,
     "Reinforcement Learning": 14,
     "AutoML": 4
   },
   "formulation_types": {
-    "Nanoparticle (generic)": 1803,
-    "Lipid nanoparticle (LNP)": 856,
-    "mRNA / nucleic acid carrier": 611,
-    "Hydrogel": 411,
-    "Liposome": 386,
-    "Microsphere": 309,
+    "Nanoparticle (generic)": 1809,
+    "Lipid nanoparticle (LNP)": 860,
+    "mRNA / nucleic acid carrier": 614,
+    "Hydrogel": 413,
+    "Liposome": 388,
+    "Microsphere": 310,
     "Nanocrystal": 204,
     "PLGA nanoparticle": 139,
     "Nanosuspension": 124,
@@ -78,17 +78,17 @@
     "PLGA implant": 33
   },
   "input_features": {
-    "Concentration": 524,
+    "Concentration": 525,
     "Particle size": 421,
-    "Temperature": 359,
+    "Temperature": 362,
     "Zeta potential": 322,
-    "Process parameters": 310,
+    "Process parameters": 313,
     "Drug loading": 307,
-    "pH": 204,
-    "Viscosity": 154,
+    "pH": 205,
+    "Viscosity": 157,
     "Surfactant concentration": 107,
+    "Polymer molecular weight": 62,
     "Polymer/lipid ratio": 61,
-    "Polymer molecular weight": 60,
     "Molecular descriptors": 55,
     "temperature": 13,
     "particle size": 5,
@@ -414,8 +414,8 @@
     "2023": 50,
     "2024": 55,
     "2025": 106,
-    "2026": 4936,
-    "2027": 9
+    "2026": 4955,
+    "2027": 10
   },
   "domain_model_matrix": {
     "in_situ_gel": {
@@ -444,7 +444,7 @@
       "XGBoost": 42,
       "ANN / MLP": 27,
       "Random Forest": 26,
-      "Ensemble": 25,
+      "Ensemble": 26,
       "Gaussian Process": 22,
       "GNN": 18,
       "Linear / PLS": 17,
@@ -459,22 +459,22 @@
     },
     "microsphere": {
       "Deep Learning": 26,
-      "Random Forest": 22,
+      "Random Forest": 23,
       "ANN / MLP": 18,
       "VAE / GAN": 17,
-      "XGBoost": 16,
+      "XGBoost": 17,
       "Ensemble": 11,
       "Transformer / LLM": 11,
+      "SVM": 11,
       "CNN": 10,
-      "SVM": 10,
+      "Linear / PLS": 9,
       "Gaussian Process": 8,
-      "Linear / PLS": 8,
       "Molecular Dynamics": 7,
       "RNN / LSTM": 4,
+      "Decision Tree": 4,
       "k-NN": 3,
       "Genetic Algorithm": 3,
-      "Reinforcement Learning": 3,
-      "Decision Tree": 3
+      "Reinforcement Learning": 3
     },
     "nanocrystal": {
       "Molecular Dynamics": 42,
@@ -505,7 +505,7 @@
       "Linear / PLS": 8,
       "ANN / MLP": 8,
       "Deep Learning": 7,
-      "Ensemble": 5,
+      "Ensemble": 6,
       "Genetic Algorithm": 4,
       "SVM": 3,
       "Random Forest": 3,
