@@ -1,7 +1,7 @@
 {
   "meta": {
-    "total_papers": 5750,
-    "total_ml_papers": 1674,
+    "total_papers": 5759,
+    "total_ml_papers": 1678,
     "domains": {
       "in_situ_gel": {
         "label": "In Situ Gel",
@@ -14,22 +14,22 @@
         "label": "Liposome",
         "label_cn": "脂质体",
         "icon": "🧫",
-        "total": 2140,
-        "ml": 693
+        "total": 2144,
+        "ml": 695
       },
       "microsphere": {
         "label": "Microsphere",
         "label_cn": "微球",
         "icon": "⚪",
-        "total": 995,
-        "ml": 313
+        "total": 997,
+        "ml": 314
       },
       "nanocrystal": {
         "label": "Nanocrystal",
         "label_cn": "纳米晶",
         "icon": "💎",
-        "total": 1277,
-        "ml": 426
+        "total": 1280,
+        "ml": 427
       },
       "plga_design": {
         "label": "PLGA Design",
@@ -62,11 +62,11 @@
     "AutoML": 4
   },
   "formulation_types": {
-    "Nanoparticle (generic)": 1932,
-    "Lipid nanoparticle (LNP)": 916,
-    "mRNA / nucleic acid carrier": 650,
-    "Hydrogel": 442,
-    "Liposome": 420,
+    "Nanoparticle (generic)": 1934,
+    "Lipid nanoparticle (LNP)": 918,
+    "mRNA / nucleic acid carrier": 651,
+    "Hydrogel": 443,
+    "Liposome": 421,
     "Microsphere": 327,
     "Nanocrystal": 212,
     "PLGA nanoparticle": 145,
@@ -78,9 +78,9 @@
     "PLGA implant": 36
   },
   "input_features": {
-    "Concentration": 552,
+    "Concentration": 553,
     "Particle size": 456,
-    "Temperature": 379,
+    "Temperature": 380,
     "Zeta potential": 340,
     "Process parameters": 331,
     "Drug loading": 326,
@@ -414,8 +414,8 @@
     "2023": 50,
     "2024": 55,
     "2025": 106,
-    "2026": 5228,
-    "2027": 28
+    "2026": 5236,
+    "2027": 29
   },
   "domain_model_matrix": {
     "in_situ_gel": {
