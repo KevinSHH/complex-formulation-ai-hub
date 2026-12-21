@@ -1,50 +1,50 @@
 {
   "meta": {
-    "total_papers": 5867,
-    "total_ml_papers": 1717,
+    "total_papers": 5897,
+    "total_ml_papers": 1726,
     "domains": {
       "in_situ_gel": {
         "label": "In Situ Gel",
         "label_cn": "原位凝胶",
         "icon": "💧",
-        "total": 479,
-        "ml": 68
+        "total": 487,
+        "ml": 69
       },
       "liposome": {
         "label": "Liposome",
         "label_cn": "脂质体",
         "icon": "🧫",
-        "total": 2178,
-        "ml": 709
+        "total": 2183,
+        "ml": 710
       },
       "microsphere": {
         "label": "Microsphere",
         "label_cn": "微球",
         "icon": "⚪",
-        "total": 1012,
-        "ml": 323
+        "total": 1021,
+        "ml": 327
       },
       "nanocrystal": {
         "label": "Nanocrystal",
         "label_cn": "纳米晶",
         "icon": "💎",
-        "total": 1309,
-        "ml": 438
+        "total": 1312,
+        "ml": 439
       },
       "plga_design": {
         "label": "PLGA Design",
         "label_cn": "PLGA 设计",
         "icon": "🧬",
-        "total": 889,
-        "ml": 179
+        "total": 894,
+        "ml": 181
       }
     }
   },
   "ai_models": {
-    "VAE / GAN": 156,
-    "Deep Learning": 150,
-    "Molecular Dynamics": 126,
-    "Transformer / LLM": 119,
+    "VAE / GAN": 157,
+    "Deep Learning": 151,
+    "Molecular Dynamics": 127,
+    "Transformer / LLM": 120,
     "XGBoost": 107,
     "ANN / MLP": 95,
     "Ensemble": 82,
@@ -62,33 +62,33 @@
     "AutoML": 4
   },
   "formulation_types": {
-    "Nanoparticle (generic)": 1978,
-    "Lipid nanoparticle (LNP)": 941,
-    "mRNA / nucleic acid carrier": 667,
-    "Hydrogel": 456,
-    "Liposome": 428,
-    "Microsphere": 330,
-    "Nanocrystal": 218,
-    "PLGA nanoparticle": 148,
+    "Nanoparticle (generic)": 1990,
+    "Lipid nanoparticle (LNP)": 944,
+    "mRNA / nucleic acid carrier": 670,
+    "Hydrogel": 464,
+    "Liposome": 431,
+    "Microsphere": 334,
+    "Nanocrystal": 220,
+    "PLGA nanoparticle": 149,
     "Nanosuspension": 138,
     "Thermosensitive hydrogel": 130,
     "In situ gel": 91,
     "PLGA microsphere": 70,
     "Block copolymer": 52,
-    "PLGA implant": 36
+    "PLGA implant": 37
   },
   "input_features": {
-    "Concentration": 560,
-    "Particle size": 468,
-    "Temperature": 385,
-    "Zeta potential": 346,
-    "Process parameters": 337,
-    "Drug loading": 332,
-    "pH": 226,
-    "Viscosity": 167,
+    "Concentration": 563,
+    "Particle size": 471,
+    "Temperature": 386,
+    "Zeta potential": 350,
+    "Process parameters": 339,
+    "Drug loading": 334,
+    "pH": 227,
+    "Viscosity": 169,
     "Surfactant concentration": 113,
     "Polymer molecular weight": 67,
-    "Polymer/lipid ratio": 62,
+    "Polymer/lipid ratio": 63,
     "Molecular descriptors": 61,
     "temperature": 13,
     "particle size": 5,
@@ -414,8 +414,8 @@
     "2023": 50,
     "2024": 55,
     "2025": 106,
-    "2026": 5336,
-    "2027": 37
+    "2026": 5365,
+    "2027": 38
   },
   "domain_model_matrix": {
     "in_situ_gel": {
@@ -437,7 +437,7 @@
       "k-NN": 1
     },
     "liposome": {
-      "Deep Learning": 89,
+      "Deep Learning": 90,
       "VAE / GAN": 80,
       "Transformer / LLM": 57,
       "Molecular Dynamics": 50,
@@ -464,9 +464,9 @@
       "ANN / MLP": 19,
       "VAE / GAN": 18,
       "SVM": 13,
+      "Transformer / LLM": 12,
       "Gaussian Process": 12,
       "Ensemble": 11,
-      "Transformer / LLM": 11,
       "CNN": 11,
       "Linear / PLS": 11,
       "Molecular Dynamics": 8,
@@ -478,7 +478,7 @@
       "GNN": 1
     },
     "nanocrystal": {
-      "Molecular Dynamics": 46,
+      "Molecular Dynamics": 47,
       "Transformer / LLM": 36,
       "Ensemble": 36,
       "ANN / MLP": 32,
@@ -499,7 +499,7 @@
       "RNN / LSTM": 1
     },
     "plga_design": {
-      "VAE / GAN": 35,
+      "VAE / GAN": 36,
       "Molecular Dynamics": 19,
       "XGBoost": 14,
       "Transformer / LLM": 13,
