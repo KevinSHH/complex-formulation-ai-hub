@@ -1,21 +1,21 @@
 {
   "meta": {
-    "total_papers": 5915,
-    "total_ml_papers": 1731,
+    "total_papers": 5923,
+    "total_ml_papers": 1734,
     "domains": {
       "in_situ_gel": {
         "label": "In Situ Gel",
         "label_cn": "原位凝胶",
         "icon": "💧",
-        "total": 489,
+        "total": 490,
         "ml": 69
       },
       "liposome": {
         "label": "Liposome",
         "label_cn": "脂质体",
         "icon": "🧫",
-        "total": 2187,
-        "ml": 711
+        "total": 2194,
+        "ml": 714
       },
       "microsphere": {
         "label": "Microsphere",
@@ -41,8 +41,8 @@
     }
   },
   "ai_models": {
-    "VAE / GAN": 159,
-    "Deep Learning": 152,
+    "VAE / GAN": 160,
+    "Deep Learning": 153,
     "Molecular Dynamics": 127,
     "Transformer / LLM": 120,
     "XGBoost": 107,
@@ -58,15 +58,15 @@
     "Decision Tree": 21,
     "k-NN": 17,
     "RNN / LSTM": 17,
-    "Reinforcement Learning": 15,
+    "Reinforcement Learning": 16,
     "AutoML": 4
   },
   "formulation_types": {
-    "Nanoparticle (generic)": 1995,
-    "Lipid nanoparticle (LNP)": 947,
-    "mRNA / nucleic acid carrier": 672,
-    "Hydrogel": 466,
-    "Liposome": 431,
+    "Nanoparticle (generic)": 2001,
+    "Lipid nanoparticle (LNP)": 953,
+    "mRNA / nucleic acid carrier": 675,
+    "Hydrogel": 468,
+    "Liposome": 433,
     "Microsphere": 336,
     "Nanocrystal": 220,
     "PLGA nanoparticle": 149,
@@ -80,10 +80,10 @@
   "input_features": {
     "Concentration": 566,
     "Particle size": 473,
-    "Temperature": 387,
+    "Temperature": 389,
     "Zeta potential": 352,
     "Process parameters": 340,
-    "Drug loading": 337,
+    "Drug loading": 338,
     "pH": 228,
     "Viscosity": 170,
     "Surfactant concentration": 113,
@@ -414,7 +414,7 @@
     "2023": 50,
     "2024": 55,
     "2025": 106,
-    "2026": 5383,
+    "2026": 5391,
     "2027": 38
   },
   "domain_model_matrix": {
@@ -437,8 +437,8 @@
       "k-NN": 1
     },
     "liposome": {
-      "Deep Learning": 91,
-      "VAE / GAN": 81,
+      "Deep Learning": 92,
+      "VAE / GAN": 82,
       "Transformer / LLM": 57,
       "Molecular Dynamics": 50,
       "XGBoost": 45,
@@ -452,8 +452,8 @@
       "CNN": 15,
       "k-NN": 9,
       "RNN / LSTM": 8,
+      "Reinforcement Learning": 8,
       "Genetic Algorithm": 7,
-      "Reinforcement Learning": 7,
       "Decision Tree": 6,
       "AutoML": 1
     },
