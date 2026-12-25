@@ -1,7 +1,7 @@
 {
   "meta": {
-    "total_papers": 5932,
-    "total_ml_papers": 1739,
+    "total_papers": 5946,
+    "total_ml_papers": 1742,
     "domains": {
       "in_situ_gel": {
         "label": "In Situ Gel",
@@ -14,8 +14,8 @@
         "label": "Liposome",
         "label_cn": "脂质体",
         "icon": "🧫",
-        "total": 2203,
-        "ml": 719
+        "total": 2217,
+        "ml": 722
       },
       "microsphere": {
         "label": "Microsphere",
@@ -41,7 +41,7 @@
     }
   },
   "ai_models": {
-    "VAE / GAN": 160,
+    "VAE / GAN": 161,
     "Deep Learning": 153,
     "Molecular Dynamics": 127,
     "Transformer / LLM": 120,
@@ -62,9 +62,9 @@
     "AutoML": 4
   },
   "formulation_types": {
-    "Nanoparticle (generic)": 2008,
-    "Lipid nanoparticle (LNP)": 956,
-    "mRNA / nucleic acid carrier": 676,
+    "Nanoparticle (generic)": 2020,
+    "Lipid nanoparticle (LNP)": 968,
+    "mRNA / nucleic acid carrier": 683,
     "Hydrogel": 470,
     "Liposome": 437,
     "Microsphere": 336,
@@ -78,12 +78,12 @@
     "PLGA implant": 37
   },
   "input_features": {
-    "Concentration": 567,
-    "Particle size": 473,
+    "Concentration": 568,
+    "Particle size": 474,
     "Temperature": 389,
     "Zeta potential": 352,
     "Process parameters": 341,
-    "Drug loading": 338,
+    "Drug loading": 340,
     "pH": 228,
     "Viscosity": 170,
     "Surfactant concentration": 113,
@@ -414,7 +414,7 @@
     "2023": 50,
     "2024": 55,
     "2025": 106,
-    "2026": 5400,
+    "2026": 5414,
     "2027": 38
   },
   "domain_model_matrix": {
@@ -438,7 +438,7 @@
     },
     "liposome": {
       "Deep Learning": 92,
-      "VAE / GAN": 82,
+      "VAE / GAN": 83,
       "Transformer / LLM": 57,
       "Molecular Dynamics": 50,
       "XGBoost": 46,
