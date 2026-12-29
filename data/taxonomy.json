@@ -1,13 +1,13 @@
 {
   "meta": {
-    "total_papers": 6092,
-    "total_ml_papers": 1791,
+    "total_papers": 6102,
+    "total_ml_papers": 1793,
     "domains": {
       "in_situ_gel": {
         "label": "In Situ Gel",
         "label_cn": "原位凝胶",
         "icon": "💧",
-        "total": 503,
+        "total": 510,
         "ml": 70
       },
       "liposome": {
@@ -28,8 +28,8 @@
         "label": "Nanocrystal",
         "label_cn": "纳米晶",
         "icon": "💎",
-        "total": 1354,
-        "ml": 456
+        "total": 1357,
+        "ml": 458
       },
       "plga_design": {
         "label": "PLGA Design",
@@ -62,30 +62,30 @@
     "AutoML": 4
   },
   "formulation_types": {
-    "Nanoparticle (generic)": 2074,
+    "Nanoparticle (generic)": 2076,
     "Lipid nanoparticle (LNP)": 988,
     "mRNA / nucleic acid carrier": 692,
-    "Hydrogel": 489,
+    "Hydrogel": 495,
     "Liposome": 454,
     "Microsphere": 350,
-    "Nanocrystal": 230,
+    "Nanocrystal": 231,
     "PLGA nanoparticle": 153,
+    "Thermosensitive hydrogel": 143,
     "Nanosuspension": 141,
-    "Thermosensitive hydrogel": 137,
     "In situ gel": 92,
     "PLGA microsphere": 73,
     "Block copolymer": 52,
     "PLGA implant": 38
   },
   "input_features": {
-    "Concentration": 591,
-    "Particle size": 494,
-    "Temperature": 405,
-    "Zeta potential": 362,
+    "Concentration": 592,
+    "Particle size": 495,
+    "Temperature": 407,
+    "Zeta potential": 364,
     "Drug loading": 358,
     "Process parameters": 354,
-    "pH": 235,
-    "Viscosity": 180,
+    "pH": 236,
+    "Viscosity": 183,
     "Surfactant concentration": 118,
     "Polymer molecular weight": 67,
     "Polymer/lipid ratio": 63,
@@ -414,7 +414,7 @@
     "2023": 50,
     "2024": 55,
     "2025": 106,
-    "2026": 5554,
+    "2026": 5564,
     "2027": 44
   },
   "domain_model_matrix": {
