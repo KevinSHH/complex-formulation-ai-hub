@@ -1,10 +1,10 @@
 {
   "platform_name": "ComplexForm-AI Hub",
   "description": "ML/AI for Complex Formulation R&D",
-  "total_papers": 6202,
+  "total_papers": 6258,
   "local_papers": 90,
-  "sniffed_papers": 6112,
-  "ml_papers": 1828,
+  "sniffed_papers": 6168,
+  "ml_papers": 1847,
   "domains": [
     "in_situ_gel",
     "liposome",
@@ -12,5 +12,5 @@
     "nanocrystal",
     "plga_design"
   ],
-  "last_updated": "2026-12-31T08:41:28Z"
+  "last_updated": "2027-01-01T08:58:08Z"
 }
